@@ -1,0 +1,18 @@
+[
+  {
+    "id": "c1d2751cb78fba85",
+    "orderCode": "9JS9W2AP",
+    "text": "amadsh konid",
+    "senderName": "محمد حسین زارع سروی",
+    "fromAdmin": false,
+    "createdAt": "2026-12-28T11:50:14.122Z"
+  },
+  {
+    "id": "cafe75b6237e18e4",
+    "orderCode": "9JS9W2AP",
+    "text": "سلام، در حال بررسی است",
+    "senderName": "مدیریت برتر نت",
+    "fromAdmin": true,
+    "createdAt": "2026-12-28T11:53:07.800Z"
+  }
+]
